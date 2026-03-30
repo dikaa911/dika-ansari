@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portofolio Dika Ansari Putra</title>
+
+<style>
+
+body{
+    font-family: Arial, sans-serif;
+    margin:0;
+    background:#f4f6f9;
+}
+
+header{
+    background:#1e3a5f;
+    color:white;
+    text-align:center;
+    padding:50px 20px;
+}
+
+header img{
+    width:120px;
+    border-radius:50%;
+    margin-bottom:10px;
+}
+
+nav{
+    background:#14273f;
+    text-align:center;
+    padding:10px;
+}
+
+nav a{
+    color:white;
+    margin:0 15px;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+nav a:hover{
+    color:#ffd700;
+}
+
+.container{
+    width:85%;
+    margin:auto;
+    padding:20px;
+}
+
+.section{
+    background:white;
+    padding:25px;
+    margin-top:20px;
+    border-radius:10px;
+    box-shadow:0 2px 8px rgba(0,0,0,0.1);
+}
+
+h2{
+    color:#1e3a5f;
+}
+
+.skill{
+    margin-bottom:15px;
+}
+
+.bar{
+    background:#ddd;
+    border-radius:20px;
+    overflow:hidden;
+}
+
+.bar div{
+    height:10px;
+    background:#1e3a5f;
+}
+
+footer{
+    background:#1e3a5f;
+    color:white;
+    text-align:center;
+    padding:15px;
+    margin-top:30px;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+
+<img src="https://i.pravatar.cc/150" alt="foto profil">
+
+<h1>Dika Ansari Putra</h1>
+<p>Digital Marketing Specialist | Data Analyst</p>
+
+</header>
+
+<nav>
+<a href="#profil">Profil</a>
+<a href="#skill">Skills</a>
+<a href="#pengalaman">Pengalaman</a>
+<a href="#pendidikan">Pendidikan</a>
+<a href="#kontak">Kontak</a>
+</nav>
+
+<div class="container">
+
+<div class="section" id="profil">
+<h2>Profil</h2>
+<p>
+Saya adalah seorang profesional yang memiliki minat pada bidang digital marketing 
+dan analisis data. Saya berfokus pada strategi pemasaran berbasis data untuk 
+meningkatkan performa bisnis di era digital.
+</p>
+</div>
+
+<div class="section" id="skill">
+<h2>Skills</h2>
+
+<div class="skill">
+<p>Digital Marketing</p>
+<div class="bar"><div style="width:90%"></div></div>
+</div>
+
+<div class="skill">
+<p>Data Analysis</p>
+<div class="bar"><div style="width:85%"></div></div>
+</div>
+
+<div class="skill">
+<p>Market Research</p>
+<div class="bar"><div style="width:80%"></div></div>
+</div>
+
+</div>
+
+<div class="section">
+<h2>Soft Skills</h2>
+<ul>
+<li>Leadership</li>
+<li>Communication</li>
+<li>Team Collaboration</li>
+</ul>
+</div>
+
+<div class="section" id="pengalaman">
+<h2>Pengalaman Kerja</h2>
+
+<p><b>Digital Marketing Specialist - Google Indonesia</b> (2023 - 2024)</p>
+<p>Mengelola kampanye digital dan meningkatkan performa iklan melalui analisis data.</p>
+
+<p><b>Data Analyst - Tokopedia</b> (2022 - 2023)</p>
+<p>Menganalisis data pengguna untuk membantu strategi bisnis dan pemasaran.</p>
+
+</div>
+
+<div class="section" id="pendidikan">
+<h2>Pendidikan</h2>
+<p>Kalla Institute</p>
+</div>
+
+<div class="section" id="kontak">
+<h2>Kontak</h2>
+<p>📱 WhatsApp : 08512345678</p>
+<p>📧 Email : dikaansari@email.com</p>
+</div>
+
+</div>
+
+<footer>
+<p>©️ 2026 Portofolio Dika Ansari Putra</p>
+</footer>
+
+</body>
+</html>
